@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confira o cardápio do Smash King.">
+    <title>Smash King | Cardápio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
+</head>
+<body>
+
+    <header class="cabecalho">
+        <a class="logo" href="index.html">SMASH <span>KING</span></a>
+
+        <nav class="menu">
+            <a href="index.html">Início</a>
+            <a class="selecionado" href="cardapio.html">Cardápio</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner-cardapio">
+            <h1>NOSSO CARDÁPIO</h1>
+            <p>Descubra seu próximo lanche favorito!</p>
+        </section>
+
+        <section class="area-cardapio">
+            <h2>ENCONTRE SEU FAVORITO</h2>
+
+            <input
+                type="search"
+                id="campoPesquisa"
+                placeholder="Pesquisar produto..."
+                aria-label="Pesquisar produtos"
+                autocomplete="off"
+            >
+
+            <div class="categorias" aria-label="Categorias de produtos">
+                <button type="button" class="categoria ativa" data-categoria="todos">
+                    Todos
+                </button>
+
+                <button type="button" class="categoria" data-categoria="hamburgueres">
+                    Hambúrgueres
+                </button>
+
+                <button type="button" class="categoria" data-categoria="acompanhamentos">
+                    Acompanhamentos
+                </button>
+
+                <button type="button" class="categoria" data-categoria="bebidas">
+                    Bebidas
+                </button>
+
+                <button type="button" class="categoria" data-categoria="sobremesas">
+                    Sobremesas
+                </button>
+            </div>
+
+            <p id="contadorProdutos" class="contador" aria-live="polite"></p>
+
+            <div class="produtos" id="listaProdutos">
+
+                <!-- HAMBÚRGUERES -->
+
+                <article class="produto" data-categoria="hamburgueres">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200&h=200&fit=crop" alt="Hambúrguer clássico">
+                    <div class="produto-info">
+                        <h3>King Classic</h3>
+                        <p>Pão, carne artesanal, queijo, alface e molho especial.</p>
+                        <span class="preco">R$ 25,90</span>
+                    </div>
+                </article>
+
+                <article class="produto" data-categoria="hamburgueres">
+                    <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=200&h=200&fit=crop" alt="Hambúrguer duplo">
+                    <div class="produto-info">
+                        <h3>Double King</h3>
+                        <p>Dois hambúrgueres, queijo cheddar e molho especial.</p>
+                        <span class="preco">R$ 32,90</span>
+                    </div>
+                </article>
+
+                <article class="produto" data-categoria="hamburgueres">
+                    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=200&h=200&fit=crop" alt="Hambúrguer com bacon">
+                    <div class="produto-info">
+                        <h3>Bacon Supreme</h3>
+                        <p>Carne artesanal, bacon crocante, queijo e barbecue.</p>
+                        <span class="preco">R$ 34,90</span>
+                    </div>
+                </article>
+
+                <article class="produto" data-categoria="hamburgueres">
+                    <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=200&h=200&fit=crop" alt="Hambúrguer com cheddar">
+                    <div class="produto-info">
+                        <h3>King Cheddar</h3>
+                        <p>Carne artesanal, cheddar cremoso e cebola caramelizada.</p>
+                        <span class="preco">R$ 31,90</span>
+                    </div>
+                </article>
+
+                <!-- ACOMPANHAMENTOS -->
+
+                <article class="produto" data-categoria="acompanhamentos">
+                    <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=200&h=200&fit=crop" alt="Batata frita">
+                    <div class="produto-info">
+                        <h3>Batata Frita</h3>
+                        <p>Porção de batatas fritas crocantes.</p>
+                        <span class="preco">R$ 14,90</span>
+                    </div>
+                </article>
+
+                <article class="produto" data-categoria="acompanhamentos">
+                    <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=200&h=200&fit=crop" alt="Batata com queijo">
+                    <div class="produto-info">
+                        <h3>Batata Cheddar</h3>
+                        <p>Batatas fritas cobertas com cheddar cremoso.</p>
+                        <span class="preco">R$ 19,90</span>
+                    </div>
+                </article>
+
+                <article class="produto" data-categoria="acompanhamentos">
+                    <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=200&h=200&fit=crop" alt="Mini sanduíche">
+                    <div class="produto-info">
+                        <h3>Mini Sanduíche</h3>
+                        <p>Sanduíche com queijo e molho especial.</p>
+                        <span class="preco">R$ 12,90</span>
+                    </div>
+                </article>
+
+                <!-- BEBIDAS -->
+
+                <article class="produto" data-categoria="bebidas">
+                    <img src="https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=200&h=200&fit=crop" alt="Refrigerante">
+                    <div class="produto-info">
+                        <h3>Refrigerante</h3>
+                        <p>Lata de refrigerante de 350 ml.</p>
+                        <span class="preco">R$ 6,00</span>
+                    </div>
+                </article>
+
+                <article class="produto" data-categoria="bebidas">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=200&h=200&fit=crop" alt="Suco natural">
+                    <div class="produto-info">
+                        <h3>Suco Natural</h3>
+                        <p>Suco natural de frutas, 300 ml.</p>
+                        <span class="preco">R$ 8,90</span>
+                    </div>
+                </article>
+
+                <article class="produto" data-categoria="bebidas">
+                    <img src="https://images.unsplash.com/photo-1437418747212-8d9709afab22?w=200&h=200&fit=crop" alt="Milkshake">
+                    <div class="produto-info">
+                        <h3>Milkshake</h3>
+                        <p>Milkshake cremoso de chocolate.</p>
+                        <span class="preco">R$ 15,90</span>
+                    </div>
+                </article>
+
+                <!-- SOBREMESAS -->
+
+                <article class="produto" data-categoria="sobremesas">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=200&h=200&fit=crop" alt="Sorvete">
+                    <div class="produto-info">
+                        <h3>Sorvete</h3>
+                        <p>Sorvete cremoso com cobertura de chocolate.</p>
+                        <span class="preco">R$ 9,90</span>
+                    </div>
+                </article>
+
+                <article class="produto" data-categoria="sobremesas">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=200&h=200&fit=crop" alt="Bolo de chocolate">
+                    <div class="produto-info">
+                        <h3>Bolo de Chocolate</h3>
+                        <p>Fatia de bolo de chocolate com cobertura.</p>
+                        <span class="preco">R$ 12,90</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="mensagemVazia" hidden>
+                Nenhum produto encontrado. Tente outra pesquisa!
+            </p>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2026 Smash King. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
