@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="style.css">
     <script src="javascript.js" defer></script>
 </head>
+
 <body>
 
     <header class="cabecalho">
@@ -49,11 +51,31 @@
                 </a>
             </div>
 
-            <img
-                class="sobre-imagem"
-                src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=900"
-                alt="Hambúrguer artesanal"
-            >
+            <img class="sobre-imagem" src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=900"
+                alt="Hambúrguer artesanal">
+        </section>
+
+        <!-- Nova seção de contato integrada ao layout -->
+        <section class="contato-secao">
+            <div class="contato-container">
+                <h2>FALE CONOSCO</h2>
+                <p>Tem alguma dúvida, sugestão ou quer fazer um elogio? Mande uma mensagem!</p>
+
+                <form class="formulario-contato" action="https://formspree.io/f/mpprpjwe" method="POST">
+                    <div class="campo-grupo">
+                        <label for="email">Seu e-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="mensagem">Sua mensagem:</label>
+                        <textarea id="mensagem" name="message" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                    </div>
+
+                    <!-- Reaproveitando a classe do seu botão principal -->
+                    <button type="submit" class="botao-principal">ENVIAR MENSAGEM</button>
+                </form>
+            </div>
         </section>
     </main>
 
@@ -62,4 +84,5 @@
     </footer>
 
 </body>
+
 </html>

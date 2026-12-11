@@ -532,3 +532,95 @@ a {
         min-height: 50px;
     }
 }
+/* =========================================
+   ESTILOS DO FORMULÁRIO DE CONTATO
+   ========================================= */
+
+.contato-secao {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    /* Se o fundo do seu site for claro, mude #141414 para #f4f4f4 */
+    background-color: #141414; 
+}
+
+.contato-container {
+    width: 100%;
+    max-width: 600px;
+    /* Se o fundo do seu site for claro, mude #1f1f1f para #ffffff */
+    background-color: #1f1f1f; 
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.contato-container h2 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+    text-transform: uppercase;
+    /* Ajuste a cor do título se necessário (ex: #ff9900 ou #e63946) */
+    color: #ffaa00; 
+}
+
+.contato-container p {
+    margin-bottom: 25px;
+    /* Se o site for claro, mude #cccccc para #555555 */
+    color: #cccccc; 
+    line-height: 1.5;
+}
+
+.formulario-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-grupo label {
+    font-weight: bold;
+    font-size: 0.95rem;
+    /* Se o site for claro, mude #ffffff para #222222 */
+    color: #ffffff; 
+}
+
+.campo-grupo input,
+.campo-grupo textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    /* Se o site for claro, ajuste a borda e o fundo para tons claros */
+    border: 1px solid #333333;
+    background-color: #2a2a2a;
+    color: #ffffff;
+    font-family: inherit; /* Garante que use a mesma fonte do resto do site */
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
+}
+
+.campo-grupo input:focus,
+.campo-grupo textarea:focus {
+    outline: none;
+    /* Cor de destaque ao clicar no campo */
+    border-color: #ffaa00; 
+    box-shadow: 0 0 0 3px rgba(255, 170, 0, 0.2);
+}
+
+.campo-grupo textarea {
+    resize: vertical; /* Permite redimensionar apenas na altura */
+}
+
+/* Garante que o <button> se comporte igual ao link <a> da classe .botao-principal */
+.formulario-contato button.botao-principal {
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    font-family: inherit;
+    font-size: 1rem;
+}
